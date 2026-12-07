@@ -20,7 +20,10 @@ jobs:
         uses: ./.github/actions/setup-build-environment
 
       - name: Run Unit Tests
-        run: pio test -e native -e native_kiss_modem -vv
+        run: pio test -e native -e native_kiss_modem -e native_lifeline -vv
+
+      - name: Check LifeLine golden vectors against the Python reference model
+        run: python3 examples/lifeline_wristband/tools/lifeline_sim.py check
 
       - name: Upload Test Results
         # Upload test results even if the test step failed.
