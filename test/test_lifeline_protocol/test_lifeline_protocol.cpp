@@ -341,3 +341,8 @@ TEST_F(LifeLineProtocolTest, GoldenVectorsMatchPythonReferenceModel) {
   EXPECT_GE(count, 20);
   EXPECT_EQ(host.sos_log.size(), 4u);
 }
+
+int main(int argc, char** argv) {
+  ::testing::InitGoogleTest(&argc, argv);
+  return RUN_ALL_TESTS();
+}
