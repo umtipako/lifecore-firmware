@@ -6,7 +6,9 @@ LifeLine phone app over BLE (Nordic UART service).
 The BLE contract is defined in the LifeLine repo:
 `refs/adrs/2026-09-28-wristband-ble-contract-and-simulator.md`
 (Dart reference: `packages/lifeline_protocol/lib/src/frames.dart`).
-That ADR is not in this repository. The layouts below are what the firmware
+That ADR is not in this repository, nor in the public `Seray-D/LifeLineWear`
+repository (as of 2026-12-29 that one only has a README and a backlog). The
+layouts below are what the firmware
 implements today; see **Open questions** for the parts still to be checked
 against the ADR.
 
